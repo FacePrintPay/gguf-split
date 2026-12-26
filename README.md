@@ -1,14 +1,13 @@
-## GGUF split Example
+# gguf-split
 
-CLI to split / merge GGUF files.
+gguf-split — Enterprise Sovereign AIOS Node in Constellation-25 & FacePrintPay (Cygel Sampson White / #MrGGTP). Exposes 0 verified DB capabilities and 21 tracked modules with RPA + NLP build automation.
 
-**Command line options:**
+## 5-Stage RPA + NLP Build Flow
+1. Instruction Input & Schema Boot (`./entrypoint_chain.sh`)
+2. NLP Analysis & Biometric Auth (FacePrintPay)
+3. Portal & Canvas Generation (`index.html`, `canvas.html`, `sponsorship.html`)
+4. Build & Packaging (`Dockerfile`, `SHA256SUMS`)
+5. Deployment & Total Recall (`c25-total-recall-manifest.json`)
 
-- `--split`: split GGUF to multiple GGUF, default operation.
-- `--split-max-size`: max size per split in `M` or `G`, f.ex. `500M` or `2G`.
-- `--split-max-tensors`: maximum tensors in each split: default(128)
-- `--merge`: merge multiple GGUF to a single GGUF. You only need to specify the name of the first GGUF to merge, the name of the merged GGUF, and the CLI will find the other GGUFs it needs within the same folder.
-
-
-## Parental Context
-- [How the AiMetaverse Came to Life](https://aimetaverse.cloud) (`.aios/parental_context.json`)
+## Entrypoints
+- `./entrypoint_chain.sh` (`schema.sql` -> `app.py` -> `index.html`)
